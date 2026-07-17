@@ -6,12 +6,13 @@ from .execution_delay import ExecutionDelayNode
 from .file_loader import WildcardFileLoaderNode
 from .randomizer import MultilineRandomChanceNode
 from .text_concatenator import TextConcatenator4Node, TextConcatenator8Node
-from .text_tag_replacer import TextRandomReplacerNode
+from .text_tag_replacer import TextRandomReplacerNode, TextMultiLineRandomReplacerNode
 
 NODE_CLASS_MAPPINGS = {
     "MultilineRandomChanceNode": MultilineRandomChanceNode,
     "ConsoleLogNode": ConsoleLogNode,
     "TextRandomReplacerNode": TextRandomReplacerNode,
+    "TextMultiLineRandomReplacerNode": TextMultiLineRandomReplacerNode,
     "WildcardFileLoaderNode": WildcardFileLoaderNode,
     "ExecutionDelayNode": ExecutionDelayNode,
     "TextConcatenator4Node": TextConcatenator4Node,
@@ -22,6 +23,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "MultilineRandomChanceNode": "🎲 Weighted Multiline Randomizer",
     "ConsoleLogNode": "🖥️ Log to Console",
     "TextRandomReplacerNode": "🏷️ Text Random Replacer",
+    "TextMultiLineRandomReplacerNode": "🏷️ Text Random Replacer (MultiLine)",
     "WildcardFileLoaderNode": "📂 Wildcard File Loader",
     "ExecutionDelayNode": "⏳ Execution Delay",
     "TextConcatenator4Node": "🧩 Text Concatenator (4-Way)",

@@ -37,8 +37,6 @@ class TextConcatenator4Node:
             return ("",)
 
         combined_output = separator.join(active_fragments)
-        combined_output = re.sub(r"\s+", " ", combined_output)
-        combined_output = re.sub(r",\s*,", ", ", combined_output)
         combined_output = combined_output.strip().rstrip(",")
 
         return (combined_output.strip(),)
@@ -106,8 +104,6 @@ class TextConcatenator8Node:
 
         # 3. Assemble and apply standard punctuation/spacing cleanup passes
         combined_output = separator.join(active_fragments)
-        combined_output = re.sub(r"\s+", " ", combined_output)
-        combined_output = re.sub(r",\s*,", ", ", combined_output)
         combined_output = combined_output.strip().rstrip(",")
 
         return (combined_output.strip(),)
